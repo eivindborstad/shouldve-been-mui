@@ -152,7 +152,7 @@ export function QuickNumberInput(props: Readonly<QuickNumberInputProps>): JSX.El
                     <OutlinedInput
                         value={inputValue.replace(',', '.')}
                         onChange={handleChange}
-                        onKeyDown={props.onKeyDown}
+                        onKeyDown={onKeyDown}
                         onClick={(e: React.MouseEvent): void => e.stopPropagation()}
                         onBlur={handleBlur}
                         size={dense ? 'small' : undefined}
@@ -185,7 +185,7 @@ export function QuickNumberInput(props: Readonly<QuickNumberInputProps>): JSX.El
                     <Input
                         value={inputValue.replace(',', '.')}
                         onChange={handleChange}
-                        onKeyDown={props.onKeyDown}
+                        onKeyDown={onKeyDown}
                         onClick={(e: React.MouseEvent): void => e.stopPropagation()}
                         onBlur={handleBlur}
                         size={dense ? 'small' : undefined}

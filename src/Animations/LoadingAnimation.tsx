@@ -180,7 +180,7 @@ export function LoadingAnimation(props: Readonly<LoadingAnimationProps>): JSX.El
         }
 
         shouldUpdate();
-        const interval: NodeJS.Timeout = setInterval(shouldUpdate, Math.ceil(props.frameMilliSeconds / 5));
+        const interval: ReturnType<typeof setInterval> = setInterval(shouldUpdate, Math.ceil(props.frameMilliSeconds / 5));
          
         return () => clearInterval(interval);
     }, [hasTerminated, grid, latestUpdateMillis, props.noChangeBehavior, props.frameMilliSeconds, props.loop, destructuredPropsInitialStateGenerator]);

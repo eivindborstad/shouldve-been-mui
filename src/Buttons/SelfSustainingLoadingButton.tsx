@@ -46,8 +46,11 @@ export function SelfSustainingLoadingButton(props: Readonly<SelfSustainingLoadin
     const [pending, setPending] = useState<boolean>(false);
 
     async function handleClick(): Promise<void> {
+        
         setPending(true);
+        
         await props.onClick();
+        
         setPending(false);
     }
 

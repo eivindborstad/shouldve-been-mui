@@ -6,7 +6,7 @@ import DialogContentText from '@mui/material/DialogContentText';
 import DialogTitle from '@mui/material/DialogTitle';
 import React, { useState } from 'react';
 import type { JSX } from 'react';
-import { LoadingButton } from '../entry';
+import { LoadingButton } from '../Buttons/LoadingButton';
 
 type ConfirmDialogProps = {
     controller: boolean,
